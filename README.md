@@ -29,3 +29,6 @@ Photos and hosting configuration are not included in this repository. See the li
 
 ## Author
 Developed by [fenil0130](https://github.com/fenil0130)
+
+<img width="2374" height="1012" alt="621ddc49-95b4-4b87-96f8-aa1d266aa104" src="https://github.com/user-attachments/assets/48d835f1-c4e2-4c70-aded-91bc05b422fe" />
+
