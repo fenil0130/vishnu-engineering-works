@@ -1,179 +1,199 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Vishnu Engineering-Portfolio</title>
+    <meta
+      name="description"
+      content="A glimpse into the high-quality machine dies, plastic molds, and metal models crafted by our workshop."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="icon" type="image/png" href="GALLERY/favv.png" />
-    <style>
-      body {
-        height: 100%;
-        width: 100%;
-      }
-    </style>
+    <link rel="icon" type="image/png" href="favv.png" />
   </head>
-  <body>
-    <nav class="nevi">
-      <a href="index.html" class="back-button"
-        ><img src="GALLERY/back-light-svgrepo-com (1).svg" alt="back-button"
-      /></a>
-      <h3><img src="GALLERY/1-removebg-preview.png" /></h3>
-    </nav>
+  <body class="portfolio-page">
+    <header class="site-header portfolio-header">
+      <a href="index.html" class="back-button portfolio-back">
+        <img src="./back-light-svgrepo-com (1).svg" alt="" />
+        <span>Vishnu Engineering Works</span>
+      </a>
+    </header>
 
-    <h1 class="my-ptf">My Portfolio</h1>
+    <main class="portfolio-main">
+      <h1 class="portfolio-title reveal-on-scroll">
+        Molds and dies we have made
+      </h1>
+      <p class="portfolio-intro reveal-on-scroll">
+        Tap any photo to see it larger.
+      </p>
 
-    <div class="gallery">
-      <a href="#img1"
-        ><img
-          src="GALLERY/one.JPG"
-          alt="Project 1"
-          class="loading-eff"
-          loading="lazy"
-      /></a>
-      <a href="#img2"
-        ><img
-          src="GALLERY/2nd.JPG"
-          alt="Project 2"
-          class="loading-eff"
-          loading="lazy"
-      /></a>
-      <a href="#img3"
-        ><img
-          src="GALLERY/3rd.JPG"
-          alt="Project 3"
-          class="loading-eff"
-          loading="lazy"
-      /></a>
-      <a href="#img4"
-        ><img
-          src="GALLERY/4th.JPG"
-          alt="Project 4"
-          class="loading-eff"
-          loading="lazy"
-      /></a>
-      <a href="#img5"
-        ><img
-          src="GALLERY/5th.JPG"
-          alt="Project 5"
-          class="loading-eff"
-          loading="lazy"
-      /></a>
-      <a href="#img6"
-        ><img
-          src="GALLERY/6th.JPG"
-          alt="Project 6"
-          class="loading-eff"
-          loading="lazy"
-      /></a>
-      <a href="#img7"
-        ><img
-          src="GALLERY/7th.jpeg"
-          alt="Project 7"
-          class="loading-eff"
-          loading="lazy"
-      /></a>
-      <a href="#img8"
-        ><img
-          src="GALLERY/8th.jpeg"
-          alt="Project 8"
-          class="loading-eff"
-          loading="lazy"
-      /></a>
-      <a href="#img9"
-        ><img
-          src="GALLERY/9th.jpg"
-          alt="Project 9"
-          class="loading-eff"
-          loading="lazy"
-      /></a>
-      <a href="#img12"
-        ><img
-          src="GALLERY/10th.webp"
-          alt="Project 10"
-          class="loading-eff"
-          loading="lazy"
-      /></a>
-      <a href="#img11"
-        ><img
-          src="GALLERY/11th.webp"
-          alt="Project 11"
-          class="loading-eff"
-          loading="lazy"
-      /></a>
-      <a href="#img12"
-        ><img
-          src="GALLERY/12th.webp"
-          alt="Project 12"
-          class="loading-eff"
-          loading="lazy"
-      /></a>
-    </div>
+      <div class="portfolio-gallery">
+        <a
+          class="portfolio-thumb reveal-on-scroll"
+          href="#img1"
+          aria-label="View photo 1 full-screen"
+          ><img src="one.JPG" alt="Project 1" loading="lazy"
+        /></a>
+        <a
+          class="portfolio-thumb reveal-on-scroll"
+          href="#img2"
+          aria-label="View photo 2 full-screen"
+          ><img src="2nd.JPG" alt="Project 2" loading="lazy"
+        /></a>
+        <a
+          class="portfolio-thumb reveal-on-scroll"
+          href="#img3"
+          aria-label="View photo 3 full-screen"
+          ><img src="3rd.JPG" alt="Project 3" loading="lazy"
+        /></a>
+        <a
+          class="portfolio-thumb reveal-on-scroll"
+          href="#img4"
+          aria-label="View photo 4 full-screen"
+          ><img src="4th.JPG" alt="Project 4" loading="lazy"
+        /></a>
+        <a
+          class="portfolio-thumb reveal-on-scroll"
+          href="#img5"
+          aria-label="View photo 5 full-screen"
+          ><img src="5th.JPG" alt="Project 5" loading="lazy"
+        /></a>
+        <a
+          class="portfolio-thumb reveal-on-scroll"
+          href="#img6"
+          aria-label="View photo 6 full-screen"
+          ><img src="6th.JPG" alt="Project 6" loading="lazy"
+        /></a>
+        <a
+          class="portfolio-thumb reveal-on-scroll"
+          href="#img7"
+          aria-label="View photo 7 full-screen"
+          ><img src="7th.jpeg" alt="Project 7" loading="lazy"
+        /></a>
+        <a
+          class="portfolio-thumb reveal-on-scroll"
+          href="#img8"
+          aria-label="View photo 8 full-screen"
+          ><img src="8th.jpeg" alt="Project 8" loading="lazy"
+        /></a>
+        <a
+          class="portfolio-thumb reveal-on-scroll"
+          href="#img9"
+          aria-label="View photo 9 full-screen"
+          ><img src="9th.jpg" alt="Project 9" loading="lazy"
+        /></a>
+        <a
+          class="portfolio-thumb reveal-on-scroll"
+          href="#img10"
+          aria-label="View photo 10 full-screen"
+          ><img src="10th.webp" alt="Project 10" loading="lazy"
+        /></a>
+        <a
+          class="portfolio-thumb reveal-on-scroll"
+          href="#img11"
+          aria-label="View photo 11 full-screen"
+          ><img src="11th.webp" alt="Project 11" loading="lazy"
+        /></a>
+        <a
+          class="portfolio-thumb reveal-on-scroll"
+          href="#img12"
+          aria-label="View photo 12 full-screen"
+          ><img src="12th.webp" alt="Project 12" loading="lazy"
+        /></a>
+      </div>
 
-    <!-- Lightbox Overlays -->
+      <section class="portfolio-enquiry reveal-on-scroll" aria-label="Enquiry">
+        <p>Need a similar mold or die?</p>
+        <a class="button" href="index.html#contact">Send an Enquiry</a>
+      </section>
+    </main>
+
     <div id="img1" class="lightbox">
       <a href="#" class="lightbox-close">&times;</a>
-      <img src="GALLERY/one.JPG" alt="Project 1" />
+      <img src="one.JPG" alt="Project 1" />
     </div>
     <div id="img2" class="lightbox">
       <a href="#" class="lightbox-close">&times;</a>
-      <img src="GALLERY/2nd.JPG" alt="Project 2" />
+      <img src="2nd.JPG" alt="Project 2" />
     </div>
     <div id="img3" class="lightbox">
       <a href="#" class="lightbox-close">&times;</a>
-      <img src="GALLERY/3rd.JPG" alt="Project 3" />
+      <img src="3rd.JPG" alt="Project 3" />
     </div>
     <div id="img4" class="lightbox">
       <a href="#" class="lightbox-close">&times;</a>
-      <img src="GALLERY/4th.JPG" alt="Project 4" />
+      <img src="4th.JPG" alt="Project 4" />
     </div>
     <div id="img5" class="lightbox">
       <a href="#" class="lightbox-close">&times;</a>
-      <img src="GALLERY/5th.JPG" alt="Project 5" />
+      <img src="5th.JPG" alt="Project 5" />
     </div>
     <div id="img6" class="lightbox">
       <a href="#" class="lightbox-close">&times;</a>
-      <img src="GALLERY/6th.JPG" alt="Project 6" />
+      <img src="6th.JPG" alt="Project 6" />
     </div>
     <div id="img7" class="lightbox">
       <a href="#" class="lightbox-close">&times;</a>
-      <img src="GALLERY/7th.jpeg" alt="Project 7" />
+      <img src="7th.jpeg" alt="Project 7" />
     </div>
     <div id="img8" class="lightbox">
       <a href="#" class="lightbox-close">&times;</a>
-      <img src="GALLERY/8th.jpeg" alt="Project 8" />
+      <img src="8th.jpeg" alt="Project 8" />
     </div>
     <div id="img9" class="lightbox">
       <a href="#" class="lightbox-close">&times;</a>
-      <img src="GALLERY/9th.jpg" alt="Project 9" />
+      <img src="9th.jpg" alt="Project 9" />
     </div>
     <div id="img10" class="lightbox">
       <a href="#" class="lightbox-close">&times;</a>
-      <img src="GALLERY/10th.webp" alt="Project 10" />
+      <img src="10th.webp" alt="Project 10" />
     </div>
     <div id="img11" class="lightbox">
       <a href="#" class="lightbox-close">&times;</a>
-      <img src="GALLERY/11th.webp" alt="Project 11" />
+      <img src="11th.webp" alt="Project 11" />
     </div>
     <div id="img12" class="lightbox">
       <a href="#" class="lightbox-close">&times;</a>
-      <img src="GALLERY/12th.webp" alt="Project 12" />
+      <img src="12th.webp" alt="Project 12" />
     </div>
 
-    <footer class="my-ptf-footer">
-      <p>© 2025 Vishnu Engineering Works All rights reserved.</p>
+    <footer>
+      <div class="footer-columns">
+        <div>
+          <h2>Vishnu Engineering Works</h2>
+          <p>Custom dies, molds and industrial tooling.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <nav aria-label="Footer navigation">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#gallery">Gallery</a>
+            <a href="index.html#contact">Contact</a>
+            <a href="portfolio.html">Portfolio</a>
+          </nav>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <a href="tel:+919825588038">+91-9825588038</a>
+          <a href="mailto:vishnuengineering01@gmail.com"
+            >vishnuengineering01@gmail.com</a
+          >
+          <p>Ahmedabad, Gujarat</p>
+        </div>
+      </div>
+      <p class="footer-copyright">
+        © 2026 Vishnu Engineering Works All rights reserved.
+      </p>
     </footer>
 
-    <script>
-      document.querySelectorAll(".loading-eff").forEach((img) => {
-        if (img.complete) {
-          img.classList.add("loaded");
-        } else {
-          img.addEventListener("load", () => {
-            img.classList.add("loaded");
-          });
-        }
-      });
-    </script>
+    <script src="script.js"></script>
   </body>
 </html>
